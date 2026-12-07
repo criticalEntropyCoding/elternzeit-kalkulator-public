@@ -75,12 +75,16 @@ nicht mitgesendet.
 
 Für den Versand nutzt die App den Formulardienst **Web3Forms**
 ([web3forms.com](https://web3forms.com)). Web3Forms nimmt die Nachricht
-entgegen und leitet sie per E-Mail an uns weiter. Anbieter:
-**[Betreiber und Sitz von Web3Forms – laut deren Datenschutzerklärung
-eintragen]**. **[Prüfen: Serverstandort / Übermittlung in ein Drittland
-und Grundlage (z. B. Standardvertragsklauseln); ggf. Speicherdauer bei
-Web3Forms]**. Datenschutzerklärung von Web3Forms:
-[web3forms.com/privacy](https://web3forms.com/privacy).
+entgegen und leitet sie per E-Mail an uns weiter. Anbieter ist
+**Web3Creative** mit Sitz in Kerala, Indien; die Server von Web3Forms
+stehen in den **USA**. Deine Nachricht wird also in Drittländer außerhalb
+der EU übermittelt. Grundlage dafür sind die
+EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO), die
+Bestandteil des Auftragsverarbeitungsvertrags von Web3Forms sind
+([web3forms.com/dpa](https://web3forms.com/dpa)). Web3Forms speichert
+eingesendete Nachrichten nach eigenen Angaben höchstens drei Jahre;
+Server-Protokolle werden etwa alle zwei Monate gelöscht. Weitere
+Informationen: [docs.web3forms.com](https://docs.web3forms.com/getting-started/faq).
 
 Kann das Formular nicht senden, bietet die App an, die Nachricht mit deinem
 E-Mail-Programm zu verschicken. Dann gilt für den Versand die
