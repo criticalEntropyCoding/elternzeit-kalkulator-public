@@ -22,7 +22,7 @@ Stand: Dezember 2026
 
 ## 1. Verantwortlicher
 
-**[Vor- und Nachname]**
+**Mike Kölbl**
 
 E-Mail: [elterngeldplaner_mike@web.de](mailto:elterngeldplaner_mike@web.de)
 
